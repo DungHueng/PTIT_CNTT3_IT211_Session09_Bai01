@@ -1,0 +1,8 @@
+- System.out.println() không hỗ trợ mức độ log (level) — không phân biệt được INFO/WARN/ERROR dẫn
+ tới khó lọc và giám sát.
+
+- Không tích hợp với hệ thống log tập trung (ELK/Graylog/Datadog) hoặc cấu hình output (rolling file, retention),
+nên mất dấu khi server khởi động lại hoặc scale.
+
+- Không cho phép kèm metadata cấu trúc (timestamp, thread, class, MDC/context),
+gây khó khăn khi debug và liên kết sự kiện trong môi trường phân tán.
